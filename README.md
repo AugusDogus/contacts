@@ -3,7 +3,7 @@
   <h1>Contacts Exchange</h1>
 </div>
 
-An address book your friends fill in. Send someone a private link, they add their own details, and you export everyone to Google Contacts or a vCard file.
+A shared address book. Each person adds their own contact details through an invitation link, and the owner can export the list to Google Contacts or a vCard file.
 
 Live at [contacts.exchange](https://contacts.exchange). Built with SvelteKit, Better Auth, Drizzle, and Turso.
 
